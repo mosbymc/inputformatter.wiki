@@ -12,10 +12,15 @@ In addition, each input that you want to be formatted need an attribute called "
 In the future, I plan on the formatter support regex as well as a simplified pattern scheme, but for the time being, it only supports the simply pattern scheme.
 
 **Pattern Scheme**
-{{ and }} - used to delimit areas of user input. Anything inside the double brackets will be treated as a value that the user can enter into the text input. Anything not inside the double brackets will be treated a a literal value and added to the user input as the user types.
 
-# - any single digit
-0 - zero or one digit
-Z - any single upper or lower case character
-a - zero or one upper or lower case character
-* - wildcard; any character
+'{{' and '}}' - used to delimit areas of user input. Anything inside the double brackets will be treated as a value that the user can enter into the text input. Anything not inside the double brackets will be treated a a literal value and added to the user input as the user types.
+
+'#' - any single digit
+
+'0' - zero or one digit
+
+'Z' - any single upper or lower case character
+
+'a' - zero or one upper or lower case character
+
+'*' - wildcard; any character
