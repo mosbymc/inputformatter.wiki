@@ -1,7 +1,7 @@
 # **formatter.js**
 
 
-The formatter currently works on the keypress event to format input by the user in a web for text input. To use the formatter, either the input itself, or a parent container (preferably the form) needs to have the class "formatInput".
+The formatter currently works on the keypress event to format input by the user in a text input. To use the formatter, either the input itself, or a parent container (preferably the form) needs to have the class "formatInput".
 
     <form id="fieldValidate1" class="formatInput">
 
