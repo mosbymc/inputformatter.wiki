@@ -17,10 +17,14 @@ In the future, I plan on the formatter support regex as well as a simplified pat
 
 '#' - any single digit
 
-'0' - zero or one digit
+'a' - any word character (alphanumeric)
 
 'Z' - any single upper or lower case character
 
-'a' - zero or one upper or lower case character
+'@' - any non-word character (non-alphanumeric)
+
+'d' - and non-digit character
+
+'s' - any non-whitespace character
 
 '*' - wildcard; any character
