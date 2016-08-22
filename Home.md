@@ -1,9 +1,7 @@
 # **formatter.js**
 
 
-The formatter currently works on the keypress and paste events to format input by the user in a text input. To use the formatter, first it must be initialized. To do so, call the init function on the formatter.
-
-    formatter().init();
+The formatter currently works on the keypress and paste events to format input by the user in a text input.
 
 Each input that you want to be formatted needs an attribute called "data-inputformat", the value of which should be set to the format you would like to have. 
 
